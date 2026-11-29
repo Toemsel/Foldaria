@@ -1,4 +1,4 @@
-accesskit_consumer 0.38.0
+accesskit_consumer 0.39.2
 Licence: MIT
 Part of Foldaria (https://github.com/Toemsel/Foldaria).
 

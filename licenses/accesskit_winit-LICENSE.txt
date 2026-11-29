@@ -1,4 +1,4 @@
-accesskit_winit 0.33.2
+accesskit_winit 0.34.2
 Licence: Apache-2.0
 Part of Foldaria (https://github.com/Toemsel/Foldaria).
 

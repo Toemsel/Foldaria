@@ -1,6 +1,6 @@
 # Foldaria Privacy Policy
 
-Effective date: 24 November 2026
+Effective date: 29 November 2026
 
 This policy explains how Foldaria, a file manager for Windows by Thomas Christof, handles your data. It applies to every
 edition of Foldaria: the Microsoft Store version and the standalone download.
@@ -17,7 +17,9 @@ Foldaria saves the following in your Windows profile, in the folder `%APPDATA%\F
 under your Windows account can read it.
 
 - **Settings and layout:** your preferences, theme, sidebar entries, open tabs and windows, column layouts, the view
-  you chose for each folder, and menu customisations.
+  you chose for each folder, menu customisations, the entries other programs add to the context menus, so menus
+  open quickly, and Windows' internal names for "Run as administrator" and "Edit in Notepad", so they work in
+  every language.
 - **Search index:** the names and locations of apps, files and folders on your drives, so the search popup can find
   them quickly. It is built on your PC and never leaves it. To keep it up to date, Foldaria reads the list of changes
   Windows keeps for each drive (only which files and folders changed, not their content). Under Settings → Search &
@@ -49,7 +51,12 @@ PC. File icons, context menus, the Recycle Bin, network drives and cloud folder 
 Other programs can add entries to Foldaria's context menu, as they do in Windows Explorer. Those entries run the other
 program's code, and that program's own privacy policy applies to them.
 
-Archives such as ZIP files are opened and extracted on your PC.
+If you don't have permission to open a folder on your PC or to rename something, Windows may ask you to allow it.
+If you agree, Windows may permanently give your account access to that folder. Foldaria never changes permissions
+itself.
+
+Archives such as ZIP files are opened and extracted on your PC. To decide whether to open an archive itself,
+Foldaria asks Windows which app opens that type of file. It does not change your default apps.
 
 In the grid view, pictures and documents show Windows' own thumbnails, and a folder can show its newest pictures and the
 icons of its other files. For a folder, Foldaria reads only its list of files, not their content, and stores nothing of
@@ -97,10 +104,11 @@ Windows needs administrator rights for that, Windows asks you first. Foldaria st
 
 ## Quick Look previews
 
-Quick Look shows the content of the file you select, on your PC. Pictures, PDFs, text and archives are read by
-Foldaria and Windows. Web pages and Markdown files are shown with Microsoft Edge's WebView2 engine: scripts are turned
-off and nothing is loaded from the internet, only the files next to the page. Office and other documents are shown by
-the preview programs installed on your PC, as in Windows Explorer; those programs' own privacy policies apply to them.
+Quick Look shows the content of the file you select, on your PC. Pictures, PDFs, fonts, text and archives are read by
+Foldaria and Windows. Fonts are not installed. Web pages and Markdown files are shown with Microsoft Edge's WebView2
+engine: scripts are turned off and nothing is loaded from the internet, only the files next to the page. Office and
+other documents are shown by the preview programs installed on your PC, as in Windows Explorer; those programs' own
+privacy policies apply to them.
 
 ## Ransomware protection
 

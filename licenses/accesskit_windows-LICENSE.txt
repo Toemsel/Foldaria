@@ -1,4 +1,4 @@
-accesskit_windows 0.34.0
+accesskit_windows 0.35.2
 Licence: MIT
 Part of Foldaria (https://github.com/Toemsel/Foldaria).
 

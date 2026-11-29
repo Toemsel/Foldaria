@@ -1,4 +1,4 @@
-i-slint-common 1.18.1
+i-slint-common 1.19.1
 Licence: Slint Royalty-free 2.0
 Part of Foldaria (https://github.com/Toemsel/Foldaria).
 

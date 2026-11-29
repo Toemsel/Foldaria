@@ -1,4 +1,4 @@
-accesskit 0.24.1
+accesskit 0.25.2
 Licence: MIT
 Part of Foldaria (https://github.com/Toemsel/Foldaria).
 

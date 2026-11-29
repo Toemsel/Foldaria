@@ -1,4 +1,4 @@
-taffy 0.10.1
+taffy 0.15.1
 Licence: MIT
 Part of Foldaria (https://github.com/Toemsel/Foldaria).
 

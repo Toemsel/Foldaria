@@ -1,4 +1,4 @@
-keyboard-types 0.7.0
+keyboard-types 0.8.3
 Licence: MIT
 Part of Foldaria (https://github.com/Toemsel/Foldaria).
 

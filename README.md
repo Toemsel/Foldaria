@@ -2,6 +2,53 @@
 
 Third-party licences: [licenses/](https://github.com/Toemsel/Foldaria/tree/main/licenses)
 
+# Version 1.16.0
+
+Make the context menus your own, open many more kinds of archives, preview fonts and use Foldaria in eight more languages.
+
+## New feature(s)
+- Customize context menus where they open: show, hide and drag entries into your order
+- Other programs' sub-menu entries without an icon use their menu's icon
+- 27 more archive types open as folders, including packages, e-books, comics and .gz files
+- Quick Look previews fonts, with a sample sentence in your language
+- Quick Look has Previous and Next buttons
+- Eight new languages: Swedish, Czech, Hungarian, Greek, Turkish, Indonesian, Traditional Chinese and Korean
+- Three new icon sets: Pebble, Mist and Peekaboo
+- All of Settings works by keyboard; mouse clicks no longer leave a focus border
+- Settings previews a font in Foldaria's windows before you choose it
+- In the Grid, Pictures, Music and other Locations folders keep their symbol on a badge
+- When you type > to run a command, a "Command" badge now shows you are in command mode
+- Windows can now ask for permission when a local folder or rename is refused
+
+## Bugfixes and Performance
+- Scrolling or clicking far down a long list no longer crashes Foldaria ([#11](https://github.com/Toemsel/Foldaria/issues/11), [#12](https://github.com/Toemsel/Foldaria/issues/12))
+- Selecting a row far away no longer briefly highlights all the rows in between
+- "Try with Windows" for refused deletes now works in every Windows language
+- Unreadable folders are no longer silently skipped when merging folders or retrying a copy or move
+- Quick Look shows WebP and other pictures supported by installed Windows codecs
+- Quick Look shows JPEG and TIFF photos the right way up
+- Unreadable disc images show an error instead of an empty folder
+- Archive errors no longer mention a password just because of the file's path
+- Quickly choosing a theme no longer leaves parts of the window light or dark
+- The default font is now Segoe UI, as Settings says, instead of Arial
+- After sorting, the current item stays in view near the end of a list
+- The Recycle Bin's empty-space menu now offers "Sort by"
+- Dragging a tab outside the window shows the move cursor
+- Location names in the address bar ignore upper and lower case in every alphabet
+- Deleting > in the address bar leaves it empty and shows suggestions
+- Address bar badge icons are easy to see in dark themes
+- The search popup shows the right program icons for local and network drives
+
+## Other
+- Quick Look now opens with Ctrl+Q instead of F3; shortcuts you changed stay
+- If another app is the default for an archive type, it opens those archives
+- Archives shown as folders get a zip icon when Windows has none
+- Context menus are more compact, with lighter icons and new default entries
+- Context menu pins and Ctrl+P are replaced by customization; pinned entries stay visible
+- The address bar shows "Anywhere" instead of "Jump" when you type several words
+- Clearer icons for music, the Recycle Bin and "Show in Windows Explorer"
+- The Papercut icon set was removed; Pastel replaces it
+
 # Version 1.15.0
 
 Run commands and open a terminal straight from the address bar, find anything by typing part of its path, and pictures that appear where you are looking first.

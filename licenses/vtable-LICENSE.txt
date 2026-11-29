@@ -1,4 +1,4 @@
-vtable 0.5.0
+vtable 0.5.1
 Licence: MIT
 Part of Foldaria (https://github.com/Toemsel/Foldaria).
 
