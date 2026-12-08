@@ -2,6 +2,39 @@
 
 Third-party licences: [licenses/](https://github.com/Toemsel/Foldaria/tree/main/licenses)
 
+# Version 1.17.0
+
+This version plays videos and music in Quick Look, adds many new columns and an "Open with" sub-menu, and makes transfer questions calmer and clearer. Narrow windows and panes now fit everything in.
+
+## New feature(s)
+- Quick Look plays videos and music, with its own controls and a remembered volume
+- About 50 new columns for photos, audio, video, documents and code, including file hashes
+- The column menu has a search field, categories, and marks for columns that are slow to read
+- Columns that read whole files ask before reading large ones; set the limit in Settings → Columns
+- "Open with" is now a sub-menu with the apps you used before for that file type
+- Narrow panes fold their buttons into a ⋯ menu, so nothing gets covered
+- Transfer questions show as a stack of cards, with plainer words and calmer colours
+- Sidebar sections can be moved by dragging their header
+- Recent now lists every place you open, including the Recycle Bin, Network and devices
+- Searches no longer show items from the Recycle Bin
+
+## Bugfixes and Performance
+- Restoring with Replace now moves the replaced item to the Recycle Bin instead of deleting it
+- Restored items get the access rights of their folder again
+- Restoring or deleting in the Recycle Bin no longer affects other items with the same name
+- A double-click can no longer answer the next transfer question by mistake
+- Deleting files twice no longer brings them back as faded rows
+- Ransomware protection warnings now also show when the block is noticed late
+- Moving or resizing a column no longer scrolls the list to the top
+- In narrow panes, the tabs no longer run under the window buttons
+- Splitting a pane no longer hides its tabs one by one
+- The search popup opened over the Start menu now stays open
+- Long text in the search popup now stays inside its field
+- The list of hidden tabs no longer leaves a shadow behind and shows its scrollbar at the edge
+
+## Other
+- Sidebar rows now have the same spacing on both sides
+
 # Version 1.16.0
 
 Make the context menus your own, open many more kinds of archives, preview fonts and use Foldaria in eight more languages.

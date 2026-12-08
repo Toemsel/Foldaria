@@ -1,6 +1,6 @@
 # Foldaria Privacy Policy
 
-Effective date: 29 November 2026
+Effective date: 8 December 2026
 
 This policy explains how Foldaria, a file manager for Windows by Thomas Christof, handles your data. It applies to every
 edition of Foldaria: the Microsoft Store version and the standalone download.
@@ -23,7 +23,8 @@ under your Windows account can read it.
 - **Search index:** the names and locations of apps, files and folders on your drives, so the search popup can find
   them quickly. It is built on your PC and never leaves it. To keep it up to date, Foldaria reads the list of changes
   Windows keeps for each drive (only which files and folders changed, not their content). Under Settings → Search &
-  Indexing you choose which drives are indexed; switching a drive off deletes its part of the index at once.
+  Indexing you choose which drives are indexed; switching a drive off deletes its part of the index at once. The
+  Recycle Bin and other trash folders are left out of the index.
 - **Search picks:** which results you chose in the search popup, so they rank higher next time.
 - **Folders you opened:** a list of the folders you visited, so the address bar can suggest them as you type.
 - **Commands you typed:** the last 100 commands you typed after `>` in the address bar, so they can be suggested
@@ -52,15 +53,34 @@ Other programs can add entries to Foldaria's context menu, as they do in Windows
 program's code, and that program's own privacy policy applies to them.
 
 If you don't have permission to open a folder on your PC or to rename something, Windows may ask you to allow it.
-If you agree, Windows may permanently give your account access to that folder. Foldaria never changes permissions
-itself.
+If you agree, Windows may permanently give your account access to that folder. Foldaria doesn't change any
+permissions for this itself.
+
+When you restore something from the Recycle Bin, Foldaria updates who can open it, as Windows does. The restored item
+gets the permissions of the folder it returns to. Permissions set directly on an item stay. If an item inside a
+restored folder was set not to take over permissions from its folder, it takes them over again, so other people
+who can use that folder may be able to open the item. If the restored item replaces another one, the replaced item
+normally goes to the Recycle Bin and gets the Recycle Bin's permissions. As Windows does, Foldaria saves the
+replaced item's original location, its size and when it was deleted next to it in the Recycle Bin. Nothing
+leaves your PC.
 
 Archives such as ZIP files are opened and extracted on your PC. To decide whether to open an archive itself,
 Foldaria asks Windows which app opens that type of file. It does not change your default apps.
 
+For "Open with" in a file's context menu, Foldaria asks Windows which apps it suggests for that type of file, and reads
+which apps you picked for it before, only to list them. It never changes what Windows keeps. Foldaria keeps its own short
+list of the apps you opened each type of file with, so the one used last comes first. That list (`open-with.json`) stays
+in Foldaria's settings folder on your PC, and nothing leaves your PC.
+
 In the grid view, pictures and documents show Windows' own thumbnails, and a folder can show its newest pictures and the
 icons of its other files. For a folder, Foldaria reads only its list of files, not their content, and stores nothing of
 them.
+
+Columns you add to a folder's view show details read from your files on your PC: for example a picture's camera
+settings, a song's artist, a document's page count, a program's signer, or where Windows noted a downloaded file
+came from. Some columns read whole files, to work out a checksum, count lines or measure loudness. Checking who
+signed a program does not go online. These details are shown only while Foldaria runs; they are not stored, and
+nothing leaves your PC.
 
 ## Pocket
 
@@ -99,8 +119,9 @@ the next time Foldaria starts. Nothing is sent anywhere.
 ## Files in use by other programs
 
 When a file can't be changed because another program is using it, Foldaria asks Windows which programs have it open
-and shows their names. Only if you click **Close** or **Kill** does Foldaria ask that program to close, or end it. If
-Windows needs administrator rights for that, Windows asks you first. Foldaria stores and sends nothing of this.
+and shows their names, each with the program's icon, which it reads from the program's file on your PC (not from a
+network drive). Only if you click **Close app** or **Force close** does Foldaria ask that program to close, or
+end it. If Windows needs administrator rights for that, Windows asks you first. Foldaria stores and sends nothing of this.
 
 ## Quick Look previews
 
@@ -108,7 +129,9 @@ Quick Look shows the content of the file you select, on your PC. Pictures, PDFs,
 Foldaria and Windows. Fonts are not installed. Web pages and Markdown files are shown with Microsoft Edge's WebView2
 engine: scripts are turned off and nothing is loaded from the internet, only the files next to the page. Office and
 other documents are shown by the preview programs installed on your PC, as in Windows Explorer; those programs' own
-privacy policies apply to them.
+privacy policies apply to them. Videos and music are read and played by Windows on your PC; nothing is sent anywhere.
+A video or song that is stored only online is first downloaded by your cloud app, as when you open it.
+The volume you set in Quick Look, and whether its sound is off, are kept in `settings.json` with your other settings.
 
 ## Ransomware protection
 
