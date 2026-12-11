@@ -2,6 +2,20 @@
 
 Third-party licences: [licenses/](https://github.com/Toemsel/Foldaria/tree/main/licenses)
 
+# Version 1.18.0
+
+This version lets you choose where long names are cut in the List and Tree. Deleting large folders is also faster and no longer freezes Foldaria.
+
+## New feature(s)
+- Settings → Columns → "Where to cut long text": cut long values at the start, middle or end
+
+## Bugfixes and Performance
+- File icons now change right away when you pick a different app for a file type
+- Foldaria stays responsive while deleting thousands of items
+- Moving many items to the Recycle Bin is about 15 % faster
+- While renaming, long names now scroll with the cursor
+- Tiles and Grid no longer go blank after the window grows or many files disappear
+
 # Version 1.17.0
 
 This version plays videos and music in Quick Look, adds many new columns and an "Open with" sub-menu, and makes transfer questions calmer and clearer. Narrow windows and panes now fit everything in.
