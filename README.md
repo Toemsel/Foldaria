@@ -2,6 +2,24 @@
 
 Third-party licences: [licenses/](https://github.com/Toemsel/Foldaria/tree/main/licenses)
 
+# Version 1.18.1
+
+This version makes Foldaria noticeably faster and fixes a few problems.
+
+## Bugfixes and Performance
+- Foldaria is faster overall, for example when drawing icons and code previews.
+- Checksums of large files are calculated much faster.
+- Large network folders open about twice as fast.
+- Searching sub-folders is much faster and starts once you pause typing.
+- Deleting files permanently is quicker, especially on network drives.
+- Foldaria stays quieter in the background while you aren't using it.
+- A folder that can't be read completely now shows an error.
+- Sub-folder search finds files again while a drive's search index is being rebuilt.
+- The empty folder picture no longer flickers.
+
+## Other
+- The program file is larger, in exchange for the extra speed.
+
 # Version 1.18.0
 
 This version lets you choose where long names are cut in the List and Tree. Deleting large folders is also faster and no longer freezes Foldaria.
